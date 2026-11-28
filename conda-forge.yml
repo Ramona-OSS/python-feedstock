@@ -17,9 +17,9 @@ github:
   tooling_branch_name: main
   user_or_org: ramonaoptics
 provider:
-  linux_64: azure
+  linux_64: github_actions
   linux_aarch64: default
-  osx_arm64: default
+  osx_arm64: github_actions
 skip_render:
   - README.md
 test: native_and_emulated

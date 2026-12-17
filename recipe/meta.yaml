@@ -99,6 +99,8 @@ source:
 
 build:
   number: {{ build_number }}
+  # We only need linux-64 and osx-arm64, where conda-forge's build uses GNU readline.
+  # Windows builds don't use readline.
   skip: true  # [(not linux64) and (not (osx and arm64))]
   python_site_packages_path: {{ site_packages_path }}
   script_env:

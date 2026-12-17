@@ -1,7 +1,7 @@
-From 3a7c25a2a32f22501c07389fc5e3041f02ab7e2d Mon Sep 17 00:00:00 2001
+From 735325842775fdb98180cd262ac23f933c9710fa Mon Sep 17 00:00:00 2001
 From: Isuru Fernando <isuruf@gmail.com>
 Date: Wed, 28 Aug 2024 11:12:22 -0500
-Subject: [PATCH 23/26] Brand Ramona Optics
+Subject: [PATCH 22/25] Brand Ramona Optics
 
 ---
  Lib/platform.py     | 1 +
@@ -9,7 +9,7 @@ Subject: [PATCH 23/26] Brand Ramona Optics
  2 files changed, 3 insertions(+), 2 deletions(-)
 
 diff --git a/Lib/platform.py b/Lib/platform.py
-index f7821ae7f28..628af468297 100644
+index f7821ae..c9b805e 100644
 --- a/Lib/platform.py
 +++ b/Lib/platform.py
 @@ -1215,6 +1215,7 @@ def _sys_version(sys_version=None):
@@ -21,7 +21,7 @@ index f7821ae7f28..628af468297 100644
              r'(?:,\s*([\w ]*)'  # ", builddate"
              r'(?:,\s*([\w :]*))?)?\)\s*'  # ", buildtime)<space>"
 diff --git a/Python/getversion.c b/Python/getversion.c
-index 8d8bc6ea700..2fc5c13dbfb 100644
+index 8d8bc6e..c72b51c 100644
 --- a/Python/getversion.c
 +++ b/Python/getversion.c
 @@ -15,9 +15,9 @@ void _Py_InitVersion(void)

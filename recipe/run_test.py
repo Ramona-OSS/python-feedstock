@@ -69,6 +69,8 @@ import test
 import test.support
 import unicodedata
 import zlib
+assert zlib.ZLIBNG_VERSION, 'zlib is not built with zlib-ng'
+assert zlib.decompress(zlib.compress(b'Foo ' * 100)) == b'Foo ' * 100
 from os import urandom
 import os
 

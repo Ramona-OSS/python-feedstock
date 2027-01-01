@@ -18,7 +18,6 @@ github:
   user_or_org: ramona-oss
 provider:
   linux_64: github_actions
-  osx_arm64: github_actions
 skip_render:
   - README.md
 test: native_and_emulated

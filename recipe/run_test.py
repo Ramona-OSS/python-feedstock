@@ -72,6 +72,10 @@ import test
 import test.support
 import unicodedata
 import zlib
+assert zlib.ZLIBNG_VERSION, 'zlib is not built with zlib-ng'
+assert zlib.decompress(zlib.compress(b'Foo ' * 100)) == b'Foo ' * 100
+assert zlib.crc32_combine(zlib.crc32(b'Foo'), zlib.crc32(b'Bar'), 3) == zlib.crc32(b'FooBar')
+assert zlib.adler32_combine(zlib.adler32(b'Foo'), zlib.adler32(b'Bar'), 3) == zlib.adler32(b'FooBar')
 from os import urandom
 import os
 

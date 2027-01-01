@@ -11,6 +11,16 @@ if [[ ! -d ${SRC_DIR}/python-bin ]]; then
   export PATH=${SRC_DIR}/python-bin/bin:${PATH}
 fi
 
+# tcl.pc privately requires zlib. We link to tcl dynamically and no longer have
+# zlib in host, so pkg-config would fail to find tcl and tk.
+# https://github.com/conda-forge/tk-feedstock/pull/70
+for tcl_pc in "${PREFIX}/lib/pkgconfig/tcl.pc" "${BUILD_PREFIX}/lib/pkgconfig/tcl.pc"; do
+  if [[ -f "${tcl_pc}" ]]; then
+    sed -i.bak -e '/^Requires\.private/d' -e '/^Libs\.private/d' "${tcl_pc}"
+    rm -f "${tcl_pc}.bak"
+  fi
+done
+
 # The LTO/PGO information was sourced from @pitrou and the Debian rules file in:
 # http://http.debian.net/debian/pool/main/p/python3.6/python3.6_3.6.2-2.debian.tar.xz
 # https://packages.debian.org/source/sid/python3.6

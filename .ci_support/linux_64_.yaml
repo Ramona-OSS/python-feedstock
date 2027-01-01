@@ -1,31 +1,43 @@
+DOCKER_PLATFORM:
+- linux/amd64
 build_type:
 - release
 bzip2:
 - '1'
 c_compiler:
-- vs
+- gcc
 c_compiler_version:
-- '2022'
+- '15'
 c_stdlib:
-- vs
+- sysroot
+c_stdlib_version:
+- '2.17'
 channel_sources:
 - conda-forge
 channel_targets:
-- conda-forge main
+- ramonaoptics main
 cxx_compiler:
-- vs
+- gxx
 cxx_compiler_version:
-- '2022'
+- '15'
+docker_image:
+- quay.io/condaforge/linux-anvil-x86_64:alma10
 expat:
 - '2'
 freethreading:
 - 'no'
+libedit:
+- '3.1'
 libffi:
 - '3.7'
 liblzma_devel:
 - '5'
 libsqlite:
 - '3'
+libuuid:
+- '2'
+ncurses:
+- '6'
 openssl:
 - '3.5'
 pin_run_as_build:
@@ -35,13 +47,15 @@ pin_run_as_build:
 python:
 - '3.15'
 target_platform:
-- win-arm64
+- linux-64
 tk:
 - '8.6'
 zip_keys:
 - - build_type
   - channel_targets
-zlib:
-- '1'
+- - c_compiler_version
+  - cxx_compiler_version
+zlib_ng:
+- '2.3'
 zstd:
 - '1.6'

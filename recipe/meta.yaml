@@ -106,8 +106,8 @@ source:
 
 build:
   number: {{ build_number }}
-  # We only need linux-64.
-  skip: true  # [not linux64]
+  # We only need linux-64 and osx-arm64.
+  skip: true  # [(not linux64) and (not (osx and arm64))]
 
 requirements:
   build:
